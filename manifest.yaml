@@ -1,0 +1,15 @@
+version: 0.0.1
+type: plugin
+name: text-to-sql-daemon
+display_name: Text to SQL Executor
+description: Execute SQL via local Plugin Daemon
+author: kiro
+icon: https://raw.githubusercontent.com/langgenius/dify/main/web/public/favicon.ico
+
+tools:
+  - name: execute_sql
+    description: Execute SQL via HTTP service
+    type: api
+    api:
+      method: post
+      url: http://host.docker.internal:5100/execute
